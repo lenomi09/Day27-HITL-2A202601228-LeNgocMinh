@@ -19,7 +19,7 @@ route_action (Confidence Routing + Hard Rules)
     | low-risk & confident     | high-risk / hard policy / low confidence
     v                          v
 execute_low_risk_action    execute_high_risk_action  <-- interrupt_before (PAUSE)
-    | (auto)                    |
+    | (auto)                   |
     |                          v
     |                    Streamlit review:  Approve | Reject | Edit
     |                          |
